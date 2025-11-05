@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="Angelo.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Angelo De Luna</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="container">
+            <img src="angelog.jpg" alt="profile picture" width="25%" height="25%">
+            <h1>Welcome to My Website</h1>
+            <p>This is a simple site I built to share a bit about myself. Feel free to explore!</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Hi, I'm Angelo De Luna. I'm passionate about web development and design. This site is a small project to practice my skills and showcase my journey. I enjoy creating things that are both useful and visually appealing.</p>
+            <p>When I'm not coding, you can find me reading, exploring new technologies, or spending time outdoors.</p>
+
+            <div class="skills">
+                <h3>Skills</h3>
+                <ul>
+                    <li>HTML, CSS, JavaScript</li>
+                    <li>Responsive Web Design</li>
+                    <li>UI/UX Design Basics</li>
+                    <li>Python (beginner level)</li>
+                    <li>Version Control (Git & GitHub)</li>
+                </ul>
+            </div>
+
+            <div class="education">
+                <h3>Education</h3>
+                <ul>
+                    <li><strong>Bachelor of Science in Information Technology</strong> — [Your University Name], [Year of Graduation]</li>
+                    <li>Online Certifications in Web Development — Coursera, freeCodeCamp</li>
+                </ul>
+            </div>
+
+            <div class="hobbies">
+                <h3>Hobbies</h3>
+                <ul>
+                    <li>Reading tech blogs and self-improvement books</li>
+                    <li>Playing basketball and staying active outdoors</li>
+                    <li>Listening to music and discovering new genres</li>
+                    <li>Experimenting with creative design projects</li>
+                    <li>Exploring new web development tools and frameworks</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Got a question or want to say hi? Drop me a message below!</p>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> My Personal Website. Made with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
